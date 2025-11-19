@@ -1,7 +1,3 @@
 module github.com/Romchik1/TelegramBot
 
 go 1.25.1
-
-require github.com/go-telegram-bot-api/telegram-bot-api v4.6.4+incompatible
-
-require github.com/technoweenie/multipartstreamer v1.0.1 // indirect
